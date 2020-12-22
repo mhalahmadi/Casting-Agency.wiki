@@ -140,8 +140,9 @@ Postman `GET https://castingagen88.herokuapp.com/actors`
 
 **Result:**
 ````
- {
- "actore":[{ 
+{
+ "actor":[
+      { 
 
           "age": "29",
 
@@ -151,7 +152,8 @@ Postman `GET https://castingagen88.herokuapp.com/actors`
  
           "name": "Emma Roberts"
 
-        }], 
+       }
+    ], 
 
     "success": true, 
 
@@ -171,21 +173,24 @@ Casting director - Casting Executive
 
 **Result:**
 ```` 
-{ "actor": [ {
+{
+ "actor": [ 
+    {
 
- "age": "30", 
+      "age": "30", 
 
-"gender": "Female", 
+      "gender": "Female", 
 
-"id": 1, "name": "Emma Roberts"
+       "id": 1, "name": "Emma Roberts"
 
- } ], 
-"success": true,
+    } 
+  ], 
+    "success": true,
 
- "total_actor": 1,
+     "total_actor": 1,
 
- "updated": 1
- }
+     "updated": 1
+}
 ````
 
 DELETE/Actor delete actor based on ID
@@ -202,10 +207,11 @@ Casting director - Casting Executive
 **Result:**
 ````
 {
+
  "delete": 1,
 
  "success": true
-
+ 
  }
 ````
 
@@ -222,19 +228,21 @@ Casting director - Casting Executive
 
 **Result:**
 ````
-{ "actors": [ {
+{ 
+  "actors": [ 
+      {
+        "age": "29",
 
- "age": "29",
+        "gender": "Female", 
 
- "gender": "Female", 
+        "id": 1,
+ 
+        "name": "Emma Roberts"
 
-"id": 1,
+       }
+     ],
 
- "name": "Emma Roberts"
-
- } ],
-
- "success": true 
+     "success": true 
 }
 ````
 
@@ -252,21 +260,21 @@ Casting Assistant - Casting Director - Casting Executive
 
 ````
 { 
-"movie": [ { 
+"movie": [ 
+   { 
 
-"id": 2,
+      "id": 2,
 
-"relase_date":
+      "relase_date":
 
-"Mon, 01 Oct 2012 12:12:12 GMT",
+      "Mon, 01 Oct 2012 12:12:12 GMT",
 
+      "title": "Wild Child" 
+    } 
+  ], 
+   "success": true, 
 
-"title": "Wild Child" 
-} 
-], 
-"success": true, 
-
-"total_movie": 1 
+   "total_movie": 1 
 }
 ````
 
@@ -284,15 +292,22 @@ Casting Executive
 **Result:**
 
 ```` 
-{ "movie":
- [
- { 
-"id": 4,
-"relase_date": "Mon, 01 Oct 2012 12:12:12 GMT",
-"title": "New Wild Child"
- } ],
-"success": true,
-"updated": "4"
+{ 
+"movie": [
+
+    { 
+    
+       "id": 4,
+    
+       "relase_date": "Mon, 01 Oct 2012 12:12:12 GMT",
+     
+       "title": "New Wild Child"
+    } 
+   ],
+     
+    "success": true,
+    
+    "updated": "4"
 }
 ````
 
@@ -307,10 +322,12 @@ Postman `DELETE https://castingagen88.herokuapp.com/movies/1`
 Casting Executive
 
 **Result:** 
-{ 
-"delete": 1,
+{
 
- "success": true 
+   "delete": 1,
+  
+   "success": true 
+   
 }
 ````
 
@@ -324,12 +341,17 @@ Casting Executive
 
 **Result:**
 ````
-{ "movie": [ {
- "id": 1,
- "relase_date": "Mon, 01 Oct 2012 12:12:12 GMT",
- "title": "Wild Child" 
-} ], 
-"success": true 
+{ 
+   "movie": [ 
+      {
+         "id": 1,
+         
+          "relase_date": "Mon, 01 Oct 2012 12:12:12 GMT",
+          
+          "title": "Wild Child" 
+      } 
+    ], 
+     "success": true 
 }
 ````
 
@@ -340,36 +362,42 @@ Return error in JSON as the following format:
 
 ````
 { 
-"error": 422, 
+    "error": 422, 
 
-"message": "unprocessable",
+    "message": "unprocessable",
  
-"success": false
+     "success": false
  }
 ````
 ````
 { 
-"error": 404, 
+    "error": 404, 
 
-"message": "Not Found",
+    "message": "Not Found",
 
- "success": false 
+    "success": false 
 }
 ````
 
 The API will return error as
 
 
+
 422:Uunprocessable
+
+
 
 404: Not Found
 
+
 **Testing:**
+
 
 Restore database by using command
 
 
-move to PostgreSQL file folder cd "C:\ProgramFiles\PostgreSQL\9.6\bin"
+Move to PostgreSQL file folder cd "C:\ProgramFiles\PostgreSQL\9.6\bin"
+
 
 Enter Command for restore
 
